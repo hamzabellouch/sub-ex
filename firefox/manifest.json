@@ -6,7 +6,7 @@
   "description": "Real-time live video subtitle translation for web videos (Arabic, French, English, and more).",
   "browser_specific_settings": {
     "gecko": {
-      "id": "sub-translator@extension.local",
+      "id": "sub-translator@tkno",
       "strict_min_version": "109.0"
     }
   },

@@ -43,7 +43,7 @@ SUB adheres to the principle of least privilege, requesting only the permissions
 **D. Content Scripts & Host Permissions (`<all_urls>`)**
 - **Purpose:** Allows SUB to detect video players and render the live subtitle overlay across supported websites (YouTube, LinkedIn, Facebook, and general HTML5 video pages).
 
-**E. Browser Specific Settings (Firefox Gecko ID: `sub-translator@extension.local`)**
+**E. Browser Specific Settings (Firefox Gecko ID: `sub-translator@tkno`)**
 - **Purpose:** Required by Mozilla Firefox for add-on identification, sandboxing, and Manifest V3 compliance.
 
 
@@ -133,7 +133,7 @@ If you have any questions, feedback, or concerns regarding this Privacy Policy o
 **د. نصوص المحتوى وأذونات المضيف (`<all_urls>`)**
 * **الغرض:** تمكين SUB من اكتشاف مشغلات الفيديو وعرض طبقة الترجمة الفورية على المواقع المدعومة (مثل YouTube وLinkedIn وFacebook وصفحات HTML5).
 
-**هـ. معرف موزيلا فايرفوكس (`sub-translator@extension.local`)**
+**هـ. معرف موزيلا فايرفوكس (`sub-translator@tkno`)**
 * **الغرض:** مطلوب من قبل متصفح فايرفوكس لتعريف الإضافة وضمان توافقها الكامل مع بيئة ومعايير Manifest V3.
 
 
