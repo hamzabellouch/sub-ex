@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUB</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <div class="header">
+      <div class="title-group">
+        <img src="../icons/icon48.png" alt="SUB" class="app-logo">
+        <span class="app-name">SUB</span>
+      </div>
+    </div>
+
+    <!-- Settings Controls -->
+    <div class="form-section">
+      <!-- 1. Audio Target Language -->
+      <div class="form-row">
+        <label for="targetLanguage">Audio Target Language</label>
+        <select id="targetLanguage" class="form-select">
+          <option value="ar" selected>Arabic (العربية)</option>
+          <option value="en">English (English)</option>
+          <option value="fr">French (Français)</option>
+          <option value="es">Spanish (Español)</option>
+          <option value="de">German (Deutsch)</option>
+          <option value="tr">Turkish (Türkçe)</option>
+          <option value="it">Italian (Italiano)</option>
+          <option value="pt">Portuguese (Português)</option>
+          <option value="ru">Russian (Русский)</option>
+          <option value="ja">Japanese (日本語)</option>
+          <option value="ko">Korean (한국어)</option>
+          <option value="zh">Chinese (中文)</option>
+        </select>
+      </div>
+
+      <!-- 2. Subtitle Font Size -->
+      <div class="form-row">
+        <label for="fontSize">Subtitle Font Size</label>
+        <select id="fontSize" class="form-select">
+          <option value="small" selected>Small (17px)</option>
+          <option value="medium">Medium (21px)</option>
+          <option value="large">Large (25px)</option>
+          <option value="xlarge">Extra Large (30px)</option>
+        </select>
+      </div>
+
+      <!-- 3. Background Opacity -->
+      <div class="form-row">
+        <label for="bgOpacity">Background Opacity</label>
+        <select id="bgOpacity" class="form-select">
+          <option value="0.65">Soft Transparent (65%)</option>
+          <option value="0.84" selected>Glassmorphism (84%)</option>
+          <option value="0.98">Solid Dark (98%)</option>
+        </select>
+      </div>
+
+      <!-- 4. Subtitle Style -->
+      <div class="form-row">
+        <label for="subtitleStyle">Subtitle Style</label>
+        <select id="subtitleStyle" class="form-select">
+          <option value="modern">Modern Card (Floating Header)</option>
+          <option value="classic" selected>Classic Compact (No Header)</option>
+        </select>
+      </div>
+
+      <!-- 5. Subtitle Display Mode -->
+      <div class="form-row">
+        <label for="subtitleDisplayMode">Subtitle Display</label>
+        <select id="subtitleDisplayMode" class="form-select">
+          <option value="target_only" selected>Target Language Only</option>
+          <option value="bilingual">Bilingual (Target + Original)</option>
+          <option value="source_only">Original Language Only</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Action Button -->
+    <div class="action-row">
+      <button id="mainToggleBtn" class="action-btn">Start Subtitles</button>
+    </div>
+  </div>
+
+  <script src="../lib/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
