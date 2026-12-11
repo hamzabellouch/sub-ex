@@ -2,7 +2,7 @@
 
 A modern, lightweight, privacy-focused browser extension for real-time live video subtitle translation across web videos (YouTube, LinkedIn, Facebook, and HTML5 video players), supporting both single video pages and dynamic scrolling feeds.
 
-<img width="6000" height="3375" alt="scan-qr" src="https://github.com/user-attachments/assets/52ba5019-3b93-46fc-96b7-6ccdba7a3722" />
+<img width="6000" height="3375" alt="sub" src="https://github.com/user-attachments/assets/58eace01-839d-40c5-9048-e0c78687cf95" />
 
 Compatible with all major browsers: **Chrome, Brave, Edge, Opera, Vivaldi (Chromium-based)** and **Mozilla Firefox**.
 
