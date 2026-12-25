@@ -1,6 +1,6 @@
 # Privacy Policy - SUB
 
-Last Updated: December 4, 2026
+Last Updated: December 4, 2027
 
 
 ### 0. Rule 0: Disclaimer on Modified Builds, External Packages & Unofficial Forks:
